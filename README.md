@@ -25,6 +25,7 @@ This API allows users to register, login, and manage tasks. Admin users have ele
 
 ### Project Structure
 
+```text
 src/
 ├── config/
 │   └── db.js
@@ -44,7 +45,7 @@ src/
 │   └── generateToken.js
 ├── seeds/
 │   └── createAdmin.js
-├── server.js
+└── server.js
 
 
 ### Clone the project
